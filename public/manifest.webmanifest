@@ -1,0 +1,9 @@
+{
+  "name": "Syncro Docs",
+  "short_name": "Docs",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f5f7",
+  "theme_color": "#14202b",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
