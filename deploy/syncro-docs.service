@@ -1,0 +1,18 @@
+[Unit]
+Description=Syncro Docs
+After=network.target
+
+[Service]
+Type=simple
+User=syncrodocs
+WorkingDirectory=/opt/syncro-docs
+EnvironmentFile=/opt/syncro-docs/.env
+ExecStart=/usr/bin/node server/index.js
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+ProtectSystem=full
+ReadWritePaths=/var/lib/syncro-docs /tmp
+
+[Install]
+WantedBy=multi-user.target
